@@ -1,0 +1,170 @@
+{
+  "placeholder": false,
+  "meta": {
+    "dataset": "CAIR-CVD-2025",
+    "run": "run_20261109_134547 (export cell)",
+    "alpha": 0.1,
+    "nTrain": 639,
+    "nCal": 213,
+    "formulaMaxError": 0.0004000000000026205
+  },
+  "labfree": {
+    "intercept": 3.194364487953111,
+    "features": [
+      {
+        "key": "age",
+        "label": "Age",
+        "unit": "years",
+        "type": "number",
+        "coef": 0.0024568965903786055,
+        "mean": 46.72423146473779,
+        "default": 46.0,
+        "min": 25.0,
+        "max": 79.0,
+        "step": 1,
+        "group": "Age"
+      },
+      {
+        "key": "sex",
+        "label": "Sex (1 = male)",
+        "unit": "",
+        "type": "binary",
+        "coef": 0.035590254091035334,
+        "mean": 0.49700085689802914,
+        "default": 0.0,
+        "min": 0.0,
+        "max": 1.0,
+        "step": 1,
+        "group": "Sex (1 = male)"
+      },
+      {
+        "key": "weight",
+        "label": "Weight",
+        "unit": "kg",
+        "type": "number",
+        "coef": -0.0036919492654699793,
+        "mean": 86.13641304347827,
+        "default": 87.0785,
+        "min": 50.1,
+        "max": 120.0,
+        "step": 0.1,
+        "group": "Body shape"
+      },
+      {
+        "key": "height_cm",
+        "label": "Height",
+        "unit": "cm",
+        "type": "number",
+        "coef": 0.0006369969039323323,
+        "mean": 175.81711261261262,
+        "default": 176.0,
+        "min": 150.0,
+        "max": 199.96,
+        "step": 0.1,
+        "group": "Body shape"
+      },
+      {
+        "key": "bmi",
+        "label": "BMI",
+        "unit": "kg/m\u00b2",
+        "type": "number",
+        "coef": 0.20931277158652778,
+        "mean": 28.45813105924596,
+        "default": 28.179499999999997,
+        "min": 15.0,
+        "max": 46.2,
+        "step": 0.1,
+        "group": "BMI"
+      },
+      {
+        "key": "sbp",
+        "label": "Systolic BP",
+        "unit": "mmHg",
+        "type": "number",
+        "coef": 0.05049514037717438,
+        "mean": 125.77717879604673,
+        "default": 125.0,
+        "min": 90.0,
+        "max": 179.0,
+        "step": 1,
+        "group": "Systolic BP"
+      },
+      {
+        "key": "dbp",
+        "label": "Diastolic BP",
+        "unit": "mmHg",
+        "type": "number",
+        "coef": 0.00604573630631647,
+        "mean": 82.87601809954751,
+        "default": 82.0,
+        "min": 60.0,
+        "max": 119.0,
+        "step": 1,
+        "group": "Diastolic BP"
+      },
+      {
+        "key": "dm",
+        "label": "Diabetes",
+        "unit": "",
+        "type": "binary",
+        "coef": 2.024317778869561,
+        "mean": 0.5072836332476436,
+        "default": 1.0,
+        "min": 0.0,
+        "max": 1.0,
+        "step": 1,
+        "group": "Diabetes"
+      }
+    ]
+  },
+  "conformal": {
+    "q": 1.8514197024993937
+  },
+  "formula": {
+    "intercept": 0.0,
+    "coef": {
+      "bmi": 0.2,
+      "tc": 0.02,
+      "sbp": 0.05,
+      "dm": 2.0
+    },
+    "tcKey": "tc",
+    "tc": {
+      "label": "Total cholesterol",
+      "unit": "mg/dL",
+      "min": 100.0,
+      "max": 300.0,
+      "default": 199.5
+    }
+  },
+  "bands": {
+    "tertiles": [
+      15.857999999999999,
+      17.987
+    ],
+    "topTertile": [
+      17.987
+    ],
+    "top20": [
+      19.068
+    ]
+  },
+  "holdout": {
+    "n": 216,
+    "coverage": 0.9212962962962963,
+    "modes": {
+      "tertiles": {
+        "referralRate": 0.7870370370370371,
+        "bandAccuracy": 1.0
+      },
+      "topTertile": {
+        "referralRate": 0.5277777777777778,
+        "bandAccuracy": 1.0
+      },
+      "top20": {
+        "referralRate": 0.38425925925925924,
+        "bandAccuracy": 1.0
+      }
+    }
+  }
+}

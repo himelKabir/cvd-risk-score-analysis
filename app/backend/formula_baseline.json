@@ -1,0 +1,9 @@
+{
+  "source": "Development-set means (same split as models_bundle.joblib; BMI, SBP and diabetes equal the bundle's feature means, cholesterol added by backend/make_baseline.py). SHAP baseline for the exact formula.",
+  "mean": {
+    "bmi": 28.45813105924596,
+    "tc": 199.65855855855855,
+    "sbp": 125.77717879604673,
+    "dm": 0.5072836332476436
+  }
+}

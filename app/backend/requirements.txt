@@ -1,0 +1,9 @@
+# Pinned to the versions models_bundle.joblib was saved with (bundle["versions"], Colab).
+# scikit-learn 1.6.1 has no Python 3.14 build: use Python 3.13.
+fastapi==0.162.2
+uvicorn==0.51.0
+scikit-learn==1.6.1
+catboost==1.2.10
+numpy==2.4.6
+pandas==2.2.3
+joblib==1.6.0

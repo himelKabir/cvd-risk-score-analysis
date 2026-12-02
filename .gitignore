@@ -1,0 +1,23 @@
+# Node / frontend
+node_modules/
+dist/
+*.local
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Dataset (download it from Mendeley instead, see data/README.md)
+data/*.csv
+data/*.xlsx
+
+# Secrets and OS clutter
+.env
+.env.*
+.DS_Store
+Thumbs.db
+desktop.ini
