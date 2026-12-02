@@ -58,8 +58,8 @@ CAIR-CVD-2025, Mendeley Data, DOI [10.17632/d9scg7j8fp.1](https://doi.org/10.176
 
 ## Team
 
-- Siam
-- Himel Kabir
+- Md. Borhan Uddin Himel
+- Khairul Bashar Siam
 
 Supervisor: Dr. Naznin Sultana
 
